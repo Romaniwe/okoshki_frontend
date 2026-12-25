@@ -3,8 +3,8 @@
 ## Наша команда
 ### Разработчики
 - [Ровда Владимир](https://github.com/Arbit02)
-- [Быстров Даниил](https://github.com/ska66696)
 - [Сафонов Роман](https://github.com/Romaniwe)
+- [Быстров Даниил](https://github.com/ska66696)
 ### Менторы
 ## Связанные проекты
 [Репозиторий backend](https://github.com/Romaniwe/okoshki_backend)
